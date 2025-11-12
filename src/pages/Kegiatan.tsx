@@ -115,9 +115,9 @@ export default function Kegiatan() {
         .order('created_at', { ascending: false });
 
       // Admin keuangan hanya melihat yang tervalidasi
-      if (isReadOnly) {
-        query = query.eq('status_validasi', 'completed');
-      }
+      // if (isReadOnly) {
+      //   query = query.eq('status_validasi', 'completed');
+      // }
 
       const { data, error } = await query;
       if (error) throw error;
